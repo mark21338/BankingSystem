@@ -4,9 +4,9 @@
 |---|---|
 | **Project** | BankingSystem |
 | **File reviewed** | BankingSystem.java (original version) |
-| **Reviewer** | _Earl Malubay / EarlMalubs_ |
+| **Reviewer** | EarlMalubs |
 | **Developer** | mark21338 |
-| **Date** | _date_ |
+| **Date** | 12/1/2026|
 
 ## Summary
 
