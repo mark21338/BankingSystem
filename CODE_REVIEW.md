@@ -4,7 +4,7 @@
 |---|---|
 | **Project** | BankingSystem |
 | **File reviewed** | BankingSystem.java (original version) |
-| **Reviewer** | _name / GitHub username_ |
+| **Reviewer** | _Earl Malubay / EarlMalubs_ |
 | **Developer** | mark21338 |
 | **Date** | _date_ |
 
