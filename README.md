@@ -64,8 +64,8 @@ The original code was reviewed before any changes were made. The findings are do
 | Role | Member | Responsibility |
 |------|--------|----------------|
 | Developer | mark21338 | Creates and modifies the Java program |
-| Code Reviewer | _name / GitHub username_ | Examines the code and provides feedback |
-| Tester | _name / GitHub username_ | Executes test cases and checks for regressions |
+| Code Reviewer | EarlMalubs | Examines the code and provides feedback |
+| Tester | sicnarFderflA | Executes test cases and checks for regressions |
 
 ## Git Workflow
 
